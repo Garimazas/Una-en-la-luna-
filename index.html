@@ -488,6 +488,8 @@ async function juzgaYa(li,x,otra){const P=PISTA[li];if(!P)return{v:'duda'};x=x.r
     if(p.pageprops?.disambiguation!=null)continue;
     const t=p.title.replace(/ \(.*/,''),tk=key(t),tw=limpia(t).split(' '),mismo=tk==k||red.has(p.title)||(k.length>5&&lev(tk,k)<=(k.length>8?2:1)),parte=k.length>3&&w.every(a=>tw.includes(a))&&(GENTE.has(li)||w.length/tw.length>=.5);
     if(!mismo&&!parte)continue;
+    /* si ya hay un artículo con ese nombre exacto y es otra cosa, uno que solo lo contenga no lo salva (salvo apellidos sueltos) */
+    if(!mismo&&choca&&!(GENTE.has(li)&&w.length==1))continue;
     const ext=(p.extract||'').replace(/\s+/g,' '),def=p.title+'. '+(p.description||'')+'. '+ext.slice(0,320),cats=(p.categories||[]).map(c=>c.title.slice(10)).join('. ');
     const r={t:p.title,txt:(p.description||ext).slice(0,140)};
     if((p.description&&casa(P,p.description))||casa(P,def)||(P.cat&&P.si.every(z=>z.test(def+'. '+cats))&&!(P.no&&P.no.test(def))))return{v:'si',...r};
