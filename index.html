@@ -30,12 +30,13 @@ input[type=text],textarea{width:100%;background:var(--moon);color:var(--ink);bor
 .con{display:inline-block;background:var(--hot);color:#2a0b04;font-weight:700;border-radius:12px;padding:8px 14px;margin-top:14px;font-size:19px}
 .q{padding:10px 0 22px}.pl{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.pl svg{width:22px;height:34px;flex:none}.pl b{flex:1;overflow-wrap:anywhere}.pl .pts{font-family:"Bowlby One";font-size:19px;white-space:nowrap}.off{opacity:.45}
 .vd{display:inline-flex;gap:3px;vertical-align:middle}.pl .vd svg,.vd svg{width:18px;height:17px;fill:var(--hot)}.vd svg.no{fill:none;stroke:var(--line);stroke-width:2}.vd svg.cae{fill:none;stroke:var(--hot);stroke-width:2;animation:cae .5s 1.8s 3}@keyframes cae{50%{opacity:.15}}.golpe{background:var(--hot);color:#2a0b04;border-radius:16px;padding:14px 16px;font-weight:700;margin:14px 0 4px}.golpe p{margin:2px 0}
+.cu{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.res>.small{grid-column:1/-1}.ch{border-radius:8px;padding:3px 9px;font-weight:700;font-size:15px;background:var(--deep)}.ch.n0{background:#7d9a97;color:#06242a}.ch.n1{background:#a9d3cc;color:#06242a}.ch.n2{background:#f8edcf;color:#06242a}.ch.n3{background:#ffd15c;color:#3a2500}.ch.n4{background:#ff6b4a;color:#2a0b04}.ch.op{border:1px solid var(--soft);background:none;font-weight:600}.niv{display:grid;gap:8px;margin:10px 0}.niv div{display:flex;justify-content:space-between;align-items:center;max-width:260px}
 .sug:not(:empty){background:var(--deep);border-radius:16px;padding:14px}.sug button{overflow-wrap:anywhere}[hidden]{display:none!important}
 .code{font:400 clamp(44px,15vw,72px)/1 "Bowlby One",Impact;letter-spacing:.06em}
 .space{position:relative;height:min(46vh,360px);margin:14px -18px 10px;overflow:hidden;background:linear-gradient(#0a3841,#1b6a70)}
 .space .sc{position:absolute;inset:0;width:100%;height:100%}.rk{position:absolute;bottom:40px;width:30px;text-align:center;transition:transform 1.8s cubic-bezier(.2,.7,.2,1);translate:-50% 0}.rk svg{width:30px;height:48px;display:block}
 .rk span{display:block;font-size:13px;font-weight:700;background:var(--deep);border-radius:6px;margin:2px -9px 0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 3px}
-.res{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 12px}.res b{overflow-wrap:anywhere}.res .pts{font-family:"Bowlby One";font-size:22px;grid-row:span 2;align-self:center}
+.res{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 12px}.res b{overflow-wrap:anywhere}.res .pts{font-family:"Bowlby One";font-size:22px;grid-row:span 1;align-self:start}
 .panel{background:var(--deep);border-radius:18px;padding:14px 16px;margin-top:16px}.panel p:first-child{margin-top:0}
 .dbt{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.dbt b{font-size:20px;overflow-wrap:anywhere}.dbt button[aria-pressed=true]{background:var(--moon);color:var(--ink)}
 #qr svg{display:block;width:170px;height:170px;border-radius:12px}details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
@@ -401,6 +402,47 @@ nombre de pila|nombre propio|nombre femenino|antropónimo|nombre
 
 
 </script>
+<script type="text/plain" id="reglas">
+Una palabra o expresión asturiana => a
+Un país del mundo => c
+Un país de Europa => c
+Un país de América => c
+Un país de África => c
+Un país de Asia u Oceanía => c
+Un país con el rojo en la bandera => c
+Una provincia española => c
+Un concejo de Asturias => c
+Una constelación o signo del zodiaco => c
+Un elemento químico => c
+Un Pokémon => k
+Una palabra con más de 10 letras => n
+Una excusa para llegar tarde => z
+Algo que se hace antes de dormir => z
+Algo que se dice al brindar, saludar o despedirse => z
+Algo que nunca le dirías a tu suegra o a tu jefe => z
+Algo que harías si fueras invisible => z
+Algo que se hace en pareja => z
+Algo que comprarías si te toca la lotería => s+vehículo|automóvil|vivienda|edificio|joya|joyas|dispositivo|embarcación|yate|empresa|marca|inmueble|aeronave|reloj|mueble|instrumento|animal|isla|obra de arte|consola|electrodoméstico|prenda|terreno|viaje|club
+Algo que cabe en un bolsillo => s+utensilio|moneda|joya|joyas|dispositivo|dispositivo portátil|objeto pequeño|pequeño|pequeña|golosina|accesorio|semilla|semillas|papelería|documento|bisutería|herramienta manual|amuleto|juguete|insecto !! edificio|vehículo|mueble|ciudad|película|empresa
+Un regalo que se suele hacer => s+juguete|juguetes|joya|joyas|prenda|accesorio|perfume|libro|dispositivo|electrodoméstico|dulce|bebida|consola|juego|flor|flores|planta|mascota|vino|licor|chocolate|instrumento|reloj|bisutería|mueble|utensilio|objeto decorativo|calzado !! enfermedad|película|ciudad
+Algo que llevarías a la playa => s+playa|baño|bañador|agua|juego|bebida|alimento|comida|fruta|prenda|calzado|deporte|protección solar|recipiente|dispositivo|natación|buceo|accesorio|libro|lectura|refresco|cosmético !! enfermedad|empresa|película|edificio
+Algo que da miedo => s+miedo|terror|fobia|peligro|peligroso|muerte|venenos|depredador|monstruo|fantasma|enfermedad|arma|armas|desastre|criatura|mitológic|asesino|demonio|violencia|dolor|accidente|crimen|carnívoro|serpiente|arácnido|catástrofe|guerra|sobrenatural
+Un hobby o algo que hacer un domingo => s+deporte|deportiva|juego|juegos|actividad|afición|pasatiempo|arte|baile|danza|colecci|manualidad|artesanía|entretenimiento|ocio|ejercicio|técnica|cocina|música !! empresa|enfermedad
+Algo que encuentras en un bosque => s+bosque|bosques|forestal|árbol|árboles|animal|mamífero|ave|aves|insecto|planta|plantas|hongo|hongos|seta|arbusto|anfibio|reptil|musgo|roca|suelo|especie de !! empresa|película|marin|desierto
+Un hechizo, poder o superpoder => s+poder|poderes|capacidad|hechizo|hechizos|magia|mágic|habilidad|parapsicología|paranormal|sobrenatural|conjuro|facultad|maldición
+Un objeto que casi ya no se usa => s+antiguo|antigua|antiguamente|obsolet|en desuso|desuso|analógic|se utilizaba|se usaba|histórico|soporte|aparato|formato|reemplazad|sustituid|utensilio !! película|enfermedad|empresa
+Algo que hay en una fábrica o taller => s+máquina|máquinas|herramienta|herramientas|industrial|industria|mecánic|motor|dispositivo|metal|seguridad|fabricación|soldadura|eléctric|transporte de|manutención|equipo de protección|lubricante !! película|empresa|enfermedad
+Un insulto suave o apelativo gracioso => s+insulto|despectiv|tonto|tonta|necio|necia|torpe|imbécil|estúpid|persona|simple|coloquial|poco inteligente|desprecia|cobarde|vulgar|que se
+Algo que cuesta menos de un euro => s+alimento|fruta|frutas|golosina|papelería|verdura|hortaliza|caramelo|dulce|pan|semilla|utensilio pequeño|escritura|escolar|bolsa|tornillería|condimento|bebida|legumbre|cereal !! vehículo|edificio|empresa|electrodoméstico|joya
+Algo que sea redondo => s+redondo|redonda|redondead|esféric|esfera|circular|circulares|círculo|disco|globo|bola|pelota|balón|rueda|anillo|cilíndric|aro|planeta|satélite natural|moneda|estrella
+Algo que sea rojo => s+rojo|roja|rojos|rojas|rojiz|encarnad|carmes|escarlata|granate|colorado
+Algo que huela mal => s+olor|hedor|hediond|fétid|maloliente|excremento|excrementos|residuo|residuos|basura|putrefac|descomposición|fecal|azufre|sulfuro|sudor|orina|amoníaco|aguas residuales|fermentad
+Algo que hay en una fiesta => s+fiesta|fiestas|celebración|celebraciones|música|bebida|bebidas|baile|alcohólic|festiv|cumpleaños|aperitivo|cóctel|disfraz|pirotécnic|entretenimiento|juego|discoteca|comida
+Algo que se puede romper => s+vidrio|cristal|cerámica|porcelana|hueso|recipiente|vajilla|utensilio|objeto|aparato|dispositivo|mueble|vehículo|prenda|ventana|frágil|instrumento|papel|juguete|cable|herramienta|articulación|ligamento
+Un lugar al que ir de vacaciones => s+ciudad|municipio|localidad|isla|islas|país|playa|turístic|turismo|región|archipiélago|parque|montaña|costa|villa|provincia|comarca|estación de esquí|monumento|destino
+Algo que ves desde un coche o en la carretera => s+carretera|carreteras|vehículo|vehículos|tráfico|vial|señal|edificio|animal|árbol|circulación|transporte|montaña|río|puente|autopista|construcción|mamífero|ave|cultivo|automóvil|municipio
+Un sonido que hace un animal => s+sonido|voz|emitir|onomatopeya|ruido|grito|canto|bramar && animal|animales|ave|aves|perro|gato|pájaro|insecto|mamífero|onomatopeya|voz|vaca|caballo
+</script>
 <script type="text/plain" id="extra">
 Una pieza de un coche: neumático de repuesto=rueda de repuesto, pedal, cristal=ventana, manilla=manija=tirador, cerradura, llave, reposacabezas, cenicero, encendedor=mechero, parasol, techo solar, volante bimasa, maneta, portón trasero, portón, luneta trasera=luneta, luneta térmica, luz de freno=tercera luz de freno, luz antiniebla=antiniebla, luz de marcha atrás, luz de posición, luz de cruce, bombilla, piloto trasero=piloto, rejilla=calandra=parrilla, emblema=logo, moldura, faldón, estribo, taloneras, spoiler, guardabarros, paso de rueda, bisagra, cable, fusible, caja de fusibles, relé, sensor, sensor de aparcamiento, cámara de marcha atrás, pantalla, navegador=GPS, altavoz, aire acondicionado, compresor de aire acondicionado, condensador, evaporador, calefacción, ventilador=electroventilador, filtro de combustible=filtro de gasolina=filtro de gasoil, filtro de habitáculo=filtro de polen=filtro antipolen, varilla del aceite, tapón del aceite, tapón del depósito, tapón de cárter, bomba de aceite, bomba de freno, servofreno, bomba de embrague, bombín de embrague, disco de embrague, plato de presión=maza de embrague, collarín, horquilla de embrague, cable de embrague, tambor de freno, zapata de freno=zapata, líquido de frenos, refrigerante=anticongelante, aceite, ABS, ESP, dirección asistida, caja de dirección, columna de dirección, bomba de dirección, bieleta, barra de dirección, brazo de suspensión, suspensión, ballesta, barra de torsión, barra antivuelco, jaula antivuelco, arco antivuelco, puente trasero, eje, eje trasero, semieje, árbol de transmisión=transmisión, caja de transferencia, convertidor de par, sincronizador, piñón, corona, engranaje, corona de arranque, polea, polea del cigüeñal=damper del cigüeñal, correa de accesorios=correa auxiliar=correa del alternador, cadena de distribución, tensor de la cadena, patín de cadena, bloque motor=bloque, camisa del cilindro=camisa, cilindro, cámara de combustión, bulón, casquillo de biela, cojinete, tapa de balancines, junta, junta tórica, retén, asiento de válvula, guía de válvula, muelle de válvula, empujador, variador de fase, VTEC, colector de admisión, colector de escape, cuerpo de mariposa, carburador, chiclé, compresor volumétrico=supercargador, válvula de descarga=blow off, turbina, geometría variable, silenciador=silencioso, resonador, downpipe, flexible de escape, tacómetro, velocímetro, cuadro de instrumentos=cuadro, testigo, indicador de combustible=aforador, ordenador de a bordo, mando a distancia, inmovilizador, bombín de arranque=clausor, volante de cuero, caña de dirección, pomo, fuelle, selectora, varillaje, consola central, reposabrazos, alfombrilla, tapicería, isofix, raíl del asiento, pretensor, hebilla, sensor de presión, sensor de oxígeno, sensor MAP, sensor MAF, sensor de detonación, sensor del cigüeñal, sensor de ABS, corona ABS, bujía de precalentamiento=calentador, inyector bomba, rampa de inyección=common rail, bomba de inyección, regulador de presión, canister, válvula PCV, AdBlue, vaso de expansión, tapón del radiador, mando de luces, bobina de encendido, distribuidor=delco, platinos, cable de bujía, motor eléctrico, inversor, puerto de carga, batería de tracción, copela, cazoleta, tope de suspensión, coilover=suspensión roscada, tornillo de rueda, tuerca de rueda, tornillo antirrobo, espárrago, separador de rueda, contrapeso, válvula del neumático, gato, gancho de remolque, bola de remolque, baca, barras de techo, canard, vierteaguas, burlete=goma de la puerta, cerradura del maletero, cable del capó, limitador de puerta, montante=pilar A, travesaño, larguero, subchasis, cuna del motor, soporte motor=taco de motor, traviesa, cubrecárter, protector térmico, escobilla, brazo del limpiaparabrisas, motor del limpiaparabrisas, depósito del limpiaparabrisas, difusor de aire, autoblocante, viscoso, junta cardán, tulipa, trípode, guardapolvos, grasa, abrazadera, manocontacto, solenoide, electroválvula, mecatrónica
 Una herramienta: atornillador, punzón, tijera de podar, carretilla, mazo, escalera, cinta aislante, cinta de carrera, sacabocados, compás, transportador, goniómetro, galga, escuadra magnética, nivel láser, medidor láser, osciloscopio, estación de soldadura, pistola de pintar, pistola de clavos, clavadora, martillo neumático, martillo percutor, taladro percutor, taladro de columna, miniamoladora=dremel, pulidora, sierra circular, sierra de calar, sierra de cinta, sierra de mano, sierra de arco, sierra de marquetería, segueta, arco de sierra, ingletadora, cepillo de carpintero, cepillo eléctrico, tupí, regruesadora, extractor, llave de cruz, llave de bujías, llave de cadena, llave de correa, llave de impacto, llave combinada, llave de estrella, llave torx, llave de golpe, llave de perro, pistola de impacto, vaso, punta, adaptador, alicate universal, alicate de corte, alicate de punta, alicate pelacables, pinza de anillos=alicates de circlips, mordaza autoblocante=grip, tenaza, cizalla, cortatubos, curvatubos, abocardador, desatascador, ventosa, polipasto, cabrestante, grúa de taller, borriqueta, banco de trabajo, tornillo de apriete, imán, espejo telescópico, estetoscopio, destornillador de estrella, destornillador plano, destornillador buscapolos, tester, megóhmetro, telurómetro, luxómetro, termómetro infrarrojo, crisol, cincel neumático, puntero, cuña, almádena, alcotana, piqueta, paletín, fratás, talocha, cubo, hormigonera, cortadora de azulejos, regla, tiralíneas, plantilla, gramil, navaja, cuchilla, cúter, tijera de chapa, remachadora, pistola de grasa=engrasadora, aceitera, hacha, machete, azadón, layas, horca, podadora, desbrozadora, cortacésped, motoazada, soplete, equipo de soldadura TIG, soldador MIG, electrodo, impresora 3D, plegadora, prensa hidráulica, útil de calado
@@ -416,6 +458,9 @@ Algo que da miedo: guerra nuclear, bomba, pistola, cuchillo, asesino, secuestro,
 Algo que se hace antes de dormir: cepillarse el pelo, usar hilo dental, enjuague bucal, lavarse la cara, lavarse las manos, afeitarse, bañarse, quitarse la ropa, quitarse el reloj, quitarse las gafas, quitarse el sujetador, tumbarse=acostarse, meterse en la cama, taparse, colocar la almohada, mullir la almohada, poner el móvil en silencio=modo avión, apagar el ordenador, apagar la tele, ver TikTok, ver YouTube, ver una película, mirar Instagram, contestar mensajes=WhatsApp, llamar a la pareja, llamar a mi madre, jugar al móvil, jugar a videojuegos, tomar leche, tomar un vaso de leche, tomar melatonina, picar algo=comer algo, fumar, tomar una copa, recoger la cocina, preparar el desayuno, preparar el café, preparar la comida, hacer la lista de la compra, poner una lavadora, tender la ropa, planchar, comprobar la puerta, echar la llave, encender la luz de noche, poner la calefacción, apagar la calefacción, encender el ventilador, poner la manta eléctrica, bolsa de agua caliente, correr las cortinas, abrir la ventana, cerrar la ventana, poner el antimosquitos, matar un mosquito, dar de comer al perro, acariciar al gato, discutir, hablar con la pareja, abrazar=abrazarse, besarse, soñar despierto, agobiarse, repasar el día, hacer planes, estudiar, repasar, hacer deberes, trabajar, escuchar la radio, escuchar ruido blanco, respirar hondo, relajarse, hacer yoga, hacer abdominales, estirarse, dar vueltas en la cama, roncar, toser, sonarse los mocos, ponerse el antifaz, ponerse crema en los pies, cortarse las uñas, depilarse, ponerse mascarilla, ponerse rulos, hacerse una trenza, ponerse el aparato, quitarse la dentadura, tomarse la tensión, poner la insulina, mirar la hora, mirar el tiempo, calcular las horas de sueño, prometer que mañana me levanto pronto
 Un hobby o algo que hacer un domingo: comer, cenar fuera, desayunar, desayunar churros, brunch, ir a un restaurante, comer paella, cocido, ir de cañas=tomar algo, tomar café, ir de pinchos, descansar, no hacer nada=nada, vaguear, tomar el sol, bañarse, ir a la piscina, ir al spa, ir al monte, ir al campo, picnic, ir al parque, pasear al perro, jugar con el perro, jugar con los niños, ver una película, ver el fútbol, ver la Fórmula 1=Fórmula 1, ver MotoGP=motos, ver TikTok, mirar el móvil, dormir la resaca, ordenar, ordenar el armario, poner lavadoras, tender, colada, hacer la compra, cocinar para la semana=batch cooking, trabajar, deberes, hacer la declaración, ir en moto=moto, conducir, karts, circuito, rally, mecánica=arreglar el coche, tuning, slot=scalextric, modelismo, Lego, drones, volar cometas, tiro con arco, tiro al plato, golf, tenis, pádel, baloncesto, ping pong, voleibol, patinar, skate, escalada, piragüismo, rafting, buceo, snorkel, vela, montar a caballo, crossfit, pilates, taichí, boxeo, artes marciales, atletismo, triatlón, orientación, montañismo, barranquismo, parapente, camping, acampar, mirador, amanecer, ver el atardecer, excursión, escapada, visitar un pueblo, turismo, ir a un mercadillo, feria, concierto, festival, ópera, circo, zoo, acuario, parque de atracciones, bolera=bolos, billar, dardos, futbolín, casino, bingo, quiniela, póker, cartas, tute, mus, parchís, dominó, Monopoly, crucigramas, sopa de letras, cubo de Rubik, tocar el piano, tocar la batería, tocar la gaita, componer, coro, hacer música, DJ, podcast=escuchar un podcast, audiolibro, leer cómics, manga, ver anime, escribir poesía, diario, blog, YouTube, streaming, fotografiar pájaros, revelar fotos, acuarela, óleo, escultura, grabado, manualidades, scrapbooking, macramé, bordar, patchwork, encuadernar, tallar madera, carpintería, marquetería, forja, cuero, joyería, velas=hacer velas, jabones, electrónica, Arduino, robótica, domótica, retroinformática, hackear, criptografía, invertir, coleccionar monedas, coleccionar cromos, coleccionar vinilos, Warhammer=pintar miniaturas, cartas Magic, Pokémon GO, historia, idiomas=estudiar idiomas, filosofía, meteorología, geología=buscar minerales, buscar fósiles, buscar setas, coger moras, recoger castañas, huerto=huerta, cuidar plantas, acuarios, cuidar gallinas, colombofilia, canaricultura, adiestrar perros, vino=catar vino, cata, hacer sidra, mixología, repostería=hacer un bizcocho, visitar a la familia, visitar el cementerio, llamar a los padres, sexo, ligar, tener una cita, dormir hasta tarde, desayunar en la cama, arrepentirse
 Un regalo que se suele hacer: sudadera, jersey, vestido, bata, corbata, ropa interior=lencería, gorro, zapatos, chaqueta, camisa, bañador, sombrero, gorra, anillo, gemelos, pañuelo, maletín, neceser, maquillaje, crema, set de baño=gel, secador, plancha de pelo, afeitadora, cepillo eléctrico, bomba de baño, velas, incienso, difusor, jarrón, cojín, sábanas, toallas, vajilla, copas, sartén, batidora, tostadora, cuchillos, tabla de quesos, queso, aceite, café, té, licor=whisky, champán, cerveza, ginebra, sidra, dulces, galletas, turrón, tarta, cesta de frutas, videoconsola, mando, teclado, ratón, monitor, smartwatch, ebook=Kindle, altavoz inteligente, televisión, impresora 3D, disco duro, cargador, funda de móvil, coche, moto, casa, casco, coche de juguete, Scalextric, Playmobil, Barbie, Nenuco, pelota, triciclo, monopatín, cometa, tren eléctrico, maqueta, cubo de Rubik, cartas, ajedrez, manualidades, plastilina, pinturas, cuaderno para colorear, cuento, cómic, novela, atlas, diccionario, bolígrafo=pluma, estuche, calendario, álbum de fotos, póster, tablet gráfica, piano, ukelele, batería, micrófono, curso, clases, masaje, cena=cena romántica, hotel, vuelo, paseo en globo, cata de vinos, camiseta de fútbol, abono, gimnasio, esterilla, pesas, balón de baloncesto, raqueta, pala de pádel, tabla de surf, esquís, tienda de campaña, saco de dormir, navaja suiza, linterna, termo, botella, gato, pez, conejo, rosa=ramo, cactus, orquídea, árbol, semillas, sobre con dinero, lotería, cheque, acción, diamante, reloj de pared, despertador, escultura, manualidad, dibujo, carta, poema, canción, beso, abrazo, sorpresa, broma, matasuegras, nada
+Un país del mundo: Kosovo, Taiwán, Palestina, Sáhara Occidental
+Un país con el rojo en la bandera: Antigua y Barbuda, Dominica, San Cristóbal y Nieves, Belice, Zambia, Malaui, Liberia, República Democrática del Congo, República Centroafricana, Sudán del Sur, Guinea-Bisáu, Guinea Ecuatorial, Comoras, Esuatini=suazilandia, Yibuti, Santo Tomé y Príncipe, Mauritania, Fiyi, Timor Oriental, Papúa Nueva Guinea, Kiribati, Vanuatu, Tuvalu, Turkmenistán, Tayikistán, Afganistán, Brunéi, Palestina
+Una marca de comida o bebida: Carretilla, Dr Pepper, La Asturiana, Mahou San Miguel, Ruffles, Fuze Tea, Vichy Catalán, Solán de Cabras, Cabreiroá, Agua de Cuevas, El Almendro, 1880, Dulcesol, La Bella Easo, Pescanova, La Sirena, Argal, Navidul, Noel, Espuña, García Baquero, Entrepinares, El Ventero, Président, La Vaca que ríe=vaca que ríe, Babybel, Flora, Capitán Findus=Findus
 </script>
 <script>
 {
@@ -439,6 +484,10 @@ for(let l of $('#datos').textContent.split('\n')){l=l.trim();if(!l)continue;if(l
   const i=l.indexOf(': '),vis=new Set;
   LISTAS.push({tema,t:l.slice(0,i),items:l.slice(i+2).split(', ').map(x=>{const a=x.split('=');return{w:a[0],k:a.map(key),a}}).filter(x=>!vis.has(x.k[0])&&vis.add(x.k[0]))})}
 for(const l of $('#extra').textContent.split('\n')){const i=l.indexOf(': ');if(i<0)continue;const L=LISTAS.find(x=>x.t==l.trim().slice(0,i));for(const x of l.slice(i+2).trim().split(', ')){const a=x.split('='),k=a.map(key),y=L.items.find(z=>z.k.some(q=>k.includes(q)));if(y){a.forEach((w,j)=>{if(!L.items.some(z=>z.k.includes(k[j]))){y.k.push(k[j]);y.a.push(w)}})}else L.items.push({w:a[0],k,a,ex:1})}}
+/* reglas de cada pregunta: a asturiano, c lista cerrada, k pokémon, n palabra larga, z sin comprobar, s suelta (basta con compartir palabra) */
+const LOCA='Preguntas locas';
+for(const l of $('#reglas').textContent.split('\n')){const i=l.indexOf(' => ');if(i<0)continue;const L=LISTAS.find(x=>x.t==l.slice(0,i).trim()),m=l.slice(i+4).trim().match(/^([a-z])(.*)$/);if(!L)continue;L.tipo=(L.tipo||'')+m[1];if(m[2])L.pista=m[2];if(m[1]=='z')L.tema=LOCA}
+const es=(li,t)=>(LISTAS[li].tipo||'').includes(t);
 /* cómo reconocer cada lista en la definición de Wikipedia. Una línea por lista, en orden:
    «a|b && c|d !! e» = tiene que salir (a o b) y (c o d), y no e. Con + delante mira también las categorías. @ = lugares de España, * = signo de nacimiento */
 const LUGAR='asturi|astur|gijón|oviedo|avilés|cantabr|santander|gallego|gallega|galicia|coruña|vigo|vasco|vasca|bilbao|vizca|guipúzcoa|navarr|rioja|arag|zaragoza|catal|barcelona|girona|tarragona|valencian|valencia|alicante|castell|murcia|andalu|sevill|málaga|granada|córdoba|cádiz|almería|huelva|jaén|extrem|badajoz|cáceres|madrid|toledo|albacete|león|leonés|leonesa|burgos|valladolid|salamanca|canari|tenerife|balear|mallorca|ibiza|menorca|\\+34';
@@ -460,30 +509,57 @@ const lev=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.le
 /* distancia que cuenta como un solo fallo dos letras cambiadas de orden (palto, plato) */
 const dist=(a,b)=>{const d=lev(a,b);if(d==2&&a.length==b.length)for(let i=0;i<a.length-1;i++)if(a[i]!=b[i])return a.slice(0,i)+a[i+1]+a[i]+a.slice(i+2)==b?1:2;return d};
 /* ¿querías decir…? hasta dos palabras de la lista que se parezcan a lo escrito */
-function parecidas(li,x){const k=key(x);if(k.length<3||busca(li,x,true)||variante(li,x))return[];let m=9,R=[];
+function parecidas(li,x){const k=key(x);if(k.length<3||busca(li,x,true)||variante(li,x)||(es(li,'a')&&ASTUM&&formas(sinT(x)).some(f=>ASTUM.has(f))))return[];let m=9,R=[];
   for(const i of LISTAS[li].items)i.k.forEach((q,j)=>{if(q.length<3)return;const d=dist(k,q),n=Math.min(k.length,q.length),tope=n>=7?2:n>=5||q[0]==k[0]?1:0;if(d>tope||d>m)return;if(d<m){m=d;R=[]}if(!R.includes(i.a[j]))R.push(i.a[j])});
   return R.slice(0,2)}
 /* exacto=true: el jugador ha dicho que no era una errata */
 function busca(li,x,exacto){const k=key(x),L=LISTAS[li].items;let r=L.find(i=>i.k.includes(k));if(r||k.length<4)return r;
-  let m=9;if(!exacto&&k.length>4)for(const i of L)for(const q of i.k){const d=dist(k,q);if(d<m&&d<=(Math.min(k.length,q.length)>8?2:q.length>4?1:0)){m=d;r=i}}if(r)return r;
+  let m=9;if(!exacto&&k.length>4&&!es(li,'a'))for(const i of L)for(const q of i.k){const d=dist(k,q);if(d<m&&d<=(Math.min(k.length,q.length)>8?2:q.length>4?1:0)){m=d;r=i}}if(r)return r;
   const W=' '+limpia(x)+' ';if(W.length>5)r=L.find(i=>i.a.some(a=>{const b=' '+limpia(a)+' ';return GENTE.has(li)?b.includes(W):b.startsWith(W)&&W.length>=b.length*.4}));return r}
 /* «rueda delantera» vale porque contiene «rueda» */
-LISTAS.forEach((l,i)=>{if(l.tipo){PROPIO.add(i);if(l.tipo=='g')GENTE.add(i);if(l.tipo=='m')MARCAS.add(i)}});
-const ajena=(li,x)=>{const k=key(x);return k.length>2&&LISTAS.find((l,i)=>i!=li&&PISTA[i]&&l.tema!=LISTAS[li].tema&&l.items.some(z=>z.k.includes(k)))};
+LISTAS.forEach((l,i)=>{if(/[pgm]/.test(l.tipo||'')){PROPIO.add(i);if(/g/.test(l.tipo))GENTE.add(i);if(/m/.test(l.tipo))MARCAS.add(i)}});
+const ajena=(li,x)=>{const k=key(x);return k.length>2&&LISTAS.find((l,i)=>i!=li&&PISTA[i]&&!es(i,'s')&&l.tema!=LISTAS[li].tema&&l.items.some(z=>z.k.includes(k)))};
 function variante(li,x){if(PROPIO.has(li))return;const w=limpia(x).split(' ').filter(p=>!/^(de|del|la|el|los|las|con|para|y|a|en|al)$/.test(p));if(w.length<2||w.length>5)return;const L=LISTAS[li].items;
   for(let n=w.length-1;n;n--){const k=key(w.slice(0,n).join(' ')),r=k.length>2&&L.find(z=>z.k.includes(k));if(r)return w.slice(n).some(p=>ajena(li,p)&&!L.some(z=>z.k.includes(key(p))))?undefined:r}}
-/* ---- el juez: busca en Wikipedia y en la web de la marca. Devuelve {v:'si'|'no'|'duda', t, txt} ---- */
-const pide=async(u,texto)=>{const c=new AbortController,t=setTimeout(()=>c.abort(),texto?7000:5000);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw 0;return texto?await r.text():await r.json()}finally{clearTimeout(t)}};
-const API='https://es.wikipedia.org/w/api.php?format=json&origin=*&action=query&',PAG='redirects=1&prop=extracts%7Ccategories%7Cdescription%7Cpageprops&ppprop=disambiguation&cllimit=max&clshow=!hidden&exintro=1&explaintext=1&exsentences=2&exlimit=max&';
+/* ---- el juez: decide solo, sin votaciones. Devuelve {v:'si'|'no'|'red', t:fuente, txt:motivo, n:nivel 0-4, id} ---- */
+const NIV=[[10,'Muy típica'],[30,'Conocida'],[50,'Poco común'],[70,'Rara'],[100,'Rarísima']];
+const pide=async(u,texto)=>{const c=new AbortController,t=setTimeout(()=>c.abort(),texto?7000:5000);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw r.status;return texto?await r.text():await r.json()}finally{clearTimeout(t)}};
+const W='.org/w/api.php?format=json&origin=*&action=query&',API='https://es.wikipedia'+W,PAG='redirects=1&prop=extracts%7Ccategories%7Cdescription%7Cpageprops&ppprop=disambiguation&cllimit=max&clshow=!hidden&exintro=1&explaintext=1&exsentences=2&exlimit=max&';
+const qq=encodeURIComponent,vacio=()=>null;
+/* rareza real de lo que no está en la lista: visitas diarias a su artículo */
+async function nivelVisitas(t){const j=await pide(API+'redirects=1&prop=pageviews&pvipdays=30&titles='+qq(t)).catch(vacio),v=Object.values(Object.values(j?.query?.pages||{})[0]?.pageviews||{}).filter(x=>x!=null);if(!v.length)return 3;const m=v.reduce((a,b)=>a+b)/v.length;return m>=300?1:m>=60?2:m>=15?3:4}
+/* definición en el Wikcionario, sin la etimología */
+async function defWikc(x){const j=await pide('https://es.wiktionary'+W+'redirects=1&prop=extracts&explaintext=1&exlimit=1&titles='+qq(x.toLowerCase())).catch(vacio);const t=Object.values(j?.query?.pages||{})[0]?.extract;if(!t)return'';
+  const i=t.indexOf('== Español');if(i<0)return'';return t.slice(i).split(/\n== [^=]/)[0].replace(/=== *(Etimología|Pronunciación|Traducciones|Locuciones|Véase|Refranes|Información)[\s\S]*?(?=\n===|$)/g,'').replace(/(Ejemplo|Uso|Sinónimos?|Ámbito|Hipónimos|Hiperónimos?|Relacionados?):.*?(?=\n|$)/g,m=>/Uso|Hiper/.test(m)?m:'').replace(/\s+/g,' ').slice(0,1500)}
+/* diccionario de asturiano: palabra propia → traducción */
+let ASTU=null,ASTUM=null;
+const cargaAstu=()=>ASTU??=fetch('asturiano.txt').then(r=>r.ok?r.text():Promise.reject()).then(t=>{const M=new Map;for(const l of t.split('\n')){if(!l||l[0]=='#')continue;const[w,d]=l.split('=');const k=sinT(w);if(!M.has(k))M.set(k,{w,d:d||''})}return ASTUM=M}).catch(()=>{ASTU=null;return null});
+const formas=w=>{const F=[w];const pon=(a,b)=>{if(w.endsWith(a)&&w.length-a.length>1)F.push(w.slice(0,-a.length)+b)};pon('es','a');pon('es','');pon('os','u');pon('os','o');pon('a','u');pon('a','');pon('o','u');pon('s','');pon('n','');pon('ada','au');pon('aes','au');pon('aos','au');for(const[a,b]of[['ando','ar'],['iendo','er'],['iendo','ir'],['aba','ar'],['a','ar'],['e','er'],['o','ar'],['es','ar'],['en','ar'],['e','ir'],['i','ar'],['ose','ar'],['ase','ar'],['ame','ar'],['me','']])pon(a,b);return F};
+async function juzgaAstu(li,x){const M=await cargaAstu();if(!M)return{v:'red'};const P=sinT(x).replace(/[^a-zñ' ]/g,' ').split(/\s+/).filter(Boolean),propias=new Set(LISTAS[li].items.flatMap(i=>i.a.flatMap(a=>sinT(a).split(' ')))),ve=w=>{for(const f of formas(w)){const h=M.get(f);if(h&&!h.d.split(',').some(d=>[w,w.replace(/s$/,'')].includes(sinT(d))))return h;if(f.length>2&&propias.has(f))return{w:f,d:''}}};
+  const H=P.map(w=>ve(w)||null),n=H.filter(Boolean).length;if(!P.length||n<P.length/2)return{v:'no',t:'Diccionario de asturiano',txt:P.length>1?'no reconozco esas palabras como asturianas':'no aparece como palabra propia del asturiano'};
+  const h=H.find(h=>h?.d)||H.find(Boolean),igual=P.length==1&&h.d&&h.d.split(',').some(d=>lev(sinT(d),sinT(h.w))<=(h.w.length>7?2:1));
+  return{v:'si',t:'Diccionario de asturiano',txt:'«'+h.w+'»'+(h.d?' es «'+h.d.replace(/,/g,'» o «')+'»':'')+(igual?', casi igual que en castellano':''),n:igual?1:3,id:P.length==1?h.w:key(x)}}
+/* comparte una palabra con algo de la lista: «casa encantada» con «la casa del terror» */
+const VACIAS=/^(para|pero|como|cuando|donde|esta|este|esto|algo|cosa|cosas|todo|toda|muy|mucho|poco|tengo|hacer|estar|sobre|entre|desde|hasta|porque|nada|otro|otra)$/;
+const comparte=(li,x)=>{const w=limpia(x).split(' ').filter(p=>p.length>3&&!VACIAS.test(p)).map(key);return w.length&&LISTAS[li].items.find(i=>i.a.some(a=>limpia(a).split(' ').some(p=>p.length>3&&!VACIAS.test(p)&&w.includes(key(p)))))};
 const juicios=new Map;
-function juzga(li,x){const id=li+'|'+key(x);if(!juicios.has(id)){const p=juzgaYa(li,x);juicios.set(id,p);p.then(j=>{if(j.v=='red')juicios.delete(id)})}return juicios.get(id)}
-async function juzgaYa(li,x,otra){const P=PISTA[li];if(!P)return{v:'duda'};x=x.replace(/["|#<>\[\]{}]/g,' ').trim();
-  const may=x.toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()),hint=LISTAS[li].t.replace(/^(Una?|Algo) (que |tipo de )?/,'').split(/,| o /)[0],q=encodeURIComponent,vacio=()=>null;
-  const web=MARCAS.has(li)?miraWeb(li,x):Promise.resolve(null);
-  const[A,B,C,D]=await Promise.all([pide(API+PAG+'titles='+q([...new Set([x,x[0].toUpperCase()+x.slice(1),may])].join('|'))).catch(vacio),pide(API+PAG+'generator=search&gsrlimit=8&gsrsearch='+q(x)).catch(vacio),pide(API+PAG+'generator=search&gsrlimit=8&gsrsearch='+q(x+' '+hint)).catch(vacio),pide(API+'list=search&srlimit=12&srsearch='+q('"'+x+'"')).catch(vacio)]);
-  if(!A&&!B&&!D){const w=await web;return w||{v:'red'}}
+function juzga(li,x){const id=li+'|'+key(x);if(!juicios.has(id)){const p=juzgaYa(li,x).catch(()=>({v:'red'}));juicios.set(id,p);p.then(j=>{if(j.v=='red')juicios.delete(id)})}return juicios.get(id)}
+async function juzgaYa(li,x){x=x.replace(/["|#<>\[\]{}]/g,' ').replace(/\s+/g,' ').trim();const k=key(x);if(!k)return{v:'no',t:'',txt:'no es una respuesta'};
+  if(es(li,'c'))return{v:'no',t:'',txt:'no está entre los que hay'};
+  if(es(li,'a'))return juzgaAstu(li,x);
+  if(es(li,'z')){const n=limpia(x).split(' ').length;return comparte(li,x)||n>2?{v:'si',t:'',txt:'pregunta libre, sin comprobar',n:2}:{v:'no',t:'',txt:'no veo qué tiene que ver'}}
+  if(enClaude)return ajena(li,x)?{v:'no',t:'',txt:'es otra cosa: '+ajena(li,x).t.toLowerCase()}:{v:'red'};
+  if(es(li,'n')){const l=letras(x).length;if(l<=10)return{v:'no',t:'',txt:'tiene '+l+' letras'};if(limpia(x).includes(' '))return{v:'no',t:'',txt:'tiene que ser una sola palabra'};
+    const[d,j]=await Promise.all([defWikc(x),pide(API+'redirects=1&titles='+qq(x)).catch(vacio)]);const hay=d||Object.values(j?.query?.pages||{}).some(p=>p.pageid);return hay?{v:'si',t:d?'Wikcionario':'Wikipedia',txt:'existe y tiene '+l+' letras',n:l>=16?4:l>=13?3:2}:j?{v:'no',t:'',txt:'no aparece en el diccionario'}:{v:'red'}}
+  if(es(li,'k')){try{await pide('https://pokeapi.co/api/v2/pokemon-species/'+qq(sinT(x).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')));return{v:'si',t:'Pokédex',txt:'existe',n:3}}catch(z){return z===404?{v:'no',t:'Pokédex',txt:'no hay ningún Pokémon con ese nombre'}:{v:'red'}}}
+  const j=await juzgaWiki(li,x);if(j.v=='si'&&j.n==null)j.n=j.t&&j.art?await nivelVisitas(j.art):3;return j}
+async function juzgaWiki(li,x,otra){const P=PISTA[li];if(!P)return{v:'red'};
+  const may=x.toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()),hint=LISTAS[li].t.replace(/^(Una?|Algo) (que |tipo de )?/,'').split(/,| o /)[0];
+  const web=MARCAS.has(li)&&(li==23||!ajena(li,x))?miraWeb(li,x):Promise.resolve(null),wikc=PROPIO.has(li)?Promise.resolve(''):defWikc(x);
+  const[A,B,C,D]=await Promise.all([pide(API+PAG+'titles='+qq([...new Set([x,x[0].toUpperCase()+x.slice(1),may])].join('|'))).catch(vacio),pide(API+PAG+'generator=search&gsrlimit=8&gsrsearch='+qq(x)).catch(vacio),pide(API+PAG+'generator=search&gsrlimit=8&gsrsearch='+qq(x+' '+hint)).catch(vacio),pide(API+'list=search&srlimit=12&srsearch='+qq('"'+x+'"')).catch(vacio)]);
+  if(!A&&!B&&!D){const w=await web;return w?{...w,n:4}:{v:'red'}}
   const k=key(x),w=limpia(x).split(' '),red=new Set([A,B,C].flatMap(o=>[...(o?.query?.redirects||[]),...(o?.query?.normalized||[])]).filter(o=>key(o.from)==k).map(o=>o.to));
-  const vistas=new Set;let choca=null,casi=null;
+  const vistas=new Set,cerca=[];let choca=null;
   for(const p of [A,B,C].flatMap(o=>Object.values(o?.query?.pages||{}).sort((a,b)=>(a.index||0)-(b.index||0)))){if(!p.pageid||vistas.has(p.pageid))continue;vistas.add(p.pageid);
     if(p.pageprops?.disambiguation!=null)continue;
     const t=p.title.replace(/ \(.*/,''),tk=key(t),tw=limpia(t).split(' '),mismo=tk==k||red.has(p.title)||(k.length>5&&lev(tk,k)<=(k.length>8?2:1)),parte=k.length>3&&w.every(a=>tw.includes(a))&&(GENTE.has(li)||w.length/tw.length>=.5);
@@ -491,21 +567,20 @@ async function juzgaYa(li,x,otra){const P=PISTA[li];if(!P)return{v:'duda'};x=x.r
     /* si ya hay un artículo con ese nombre exacto y es otra cosa, uno que solo lo contenga no lo salva (salvo apellidos sueltos) */
     if(!mismo&&choca&&!(GENTE.has(li)&&w.length==1))continue;
     const ext=(p.extract||'').replace(/\s+/g,' '),def=p.title+'. '+(p.description||'')+'. '+ext.slice(0,320),cats=(p.categories||[]).map(c=>c.title.slice(10)).join('. ');
-    const r={t:p.title,txt:(p.description||ext).slice(0,140)};
+    const r={t:'Wikipedia',art:p.title,mismo,id:p.title,txt:p.title+': '+(p.description||ext).slice(0,130)};
     if((p.description&&casa(P,p.description))||casa(P,def)||(P.cat&&P.si.every(z=>z.test(def+'. '+cats))&&!(P.no&&P.no.test(def))))return{v:'si',...r};
     if(mismo&&!choca)choca=r}
-  /* citada en otro artículo como lo que se pide: «Tekox, empresa con la que…» */
-  if(k.length>3)for(const p of D?.query?.search||[]){const s=p.snippet.replace(/<[^>]+>/g,'').replace(/&\w+;/g,' '),i=sinT(s).indexOf(sinT(x));if(i<0)continue;const cerca=s.slice(Math.max(0,i-70),i+x.length+70);
-    if(casa(P,cerca)){if(PROPIO.has(li)&&!choca)return{v:'si',t:p.title,txt:cerca.trim()};casi??={t:p.title,txt:cerca.trim()}}
-    else if(P.si[0].test(cerca))casi??={t:p.title,txt:cerca.trim()}}
-  if(!choca){const s=await web;if(s)return s}
-  /* marca que se llama como una cosa corriente: si su web lo confirma, que decida la mesa */
-  else if(li!=23&&!/empresa|marca|compañía|conglomerado|fabricante/i.test(choca.txt)){const s=await web;if(s)return{...s,v:'duda'}}
-  if(!choca&&!casi&&!otra){const s=D?.query?.searchinfo?.suggestion;if(s&&key(s)!=k&&k.length>4&&dist(key(s),k)<=2){const j=await juzgaYa(li,s,true);if(j.v=='si')return{...j,t:'entendido como «'+s+'». '+j.t}}}
-  if(choca)return casi&&!PROPIO.has(li)?{v:'duda',...choca}:{v:'no',...choca};
-  if(casi)return{v:'duda',...casi};
-  const o=ajena(li,x);if(o)return{v:'no',t:'',txt:'es de otra categoría ('+o.t.toLowerCase()+')'};
-  return{v:'nada'}}
+  /* el Wikcionario puede recoger otra acepción que sí encaja */
+  const d=await wikc;if(d&&casa(P,d))return{v:'si',t:'Wikcionario',txt:d.replace(/^.*?\b1\b\s*/,'').slice(0,130),n:choca?null:3,art:choca?.art,mismo:true,id:x};
+  /* citada en otro artículo justo como lo que se pide: «Tekox, empresa con la que…» */
+  if(k.length>3)for(const p of D?.query?.search||[]){const s=p.snippet.replace(/<[^>]+>/g,'').replace(/&\w+;/g,' '),i=sinT(s).indexOf(sinT(x));if(i<0)continue;const c=s.slice(Math.max(0,i-60),i+x.length+60);if(casa(P,c))cerca.push({v:'si',t:'Wikipedia',txt:'citada en «'+p.title+'»: '+c.trim(),n:4,id:x})}
+  if(!choca&&cerca.length)return cerca[0];
+  if(!choca||(li!=23&&!/empresa|marca|compañía|conglomerado|fabricante/i.test(choca.txt))){const s=await web;if(s)return{...s,n:4,id:x}}
+  if(!choca&&!otra){const s=D?.query?.searchinfo?.suggestion;if(s&&key(s)!=k&&k.length>4&&dist(key(s),k)<=2){const j=await juzgaWiki(li,s,true);if(j.v=='si')return{...j,txt:'entendido como «'+s+'». '+j.txt}}}
+  if(es(li,'s')){const c=comparte(li,x);if(c)return{v:'si',t:'',txt:'parecida a «'+c.w+'»',n:2,id:x}}
+  if(choca)return{v:'no',...choca};
+  const o=ajena(li,x);if(o)return{v:'no',t:'',txt:'es otra cosa: '+o.t.toLowerCase()};
+  return{v:'no',t:'',txt:'no encuentro que exista o que tenga que ver'}}
 /* la propia web de la marca, leída con r.jina.ai porque el navegador no deja abrir otras páginas */
 async function miraWeb(li,x){const d=limpia(x).replace(/[^a-z0-9]/g,'');if(d.length<3||d.length>30)return null;
   const lee=async u=>{const t=(await pide('https://r.jina.ai/https://www.'+u,true)).replace(/\]\(.*?\)/g,'] ').replace(/\s+/g,' ');const cab=t.slice(0,260);
@@ -514,11 +589,11 @@ async function miraWeb(li,x){const d=limpia(x).replace(/[^a-z0-9]/g,'');if(d.len
     if(li==23?/espa[ñn]a|\+34/i.test(m)&&RegExp('('+LUGAR.replace('|\\+34','')+'|\\+34)','i').test(m):casa(P,m))return{v:'si',t:'www.'+u,txt:(t.match(/Title: (.*?) URL Source/)?.[1]||'').slice(0,120)};return null};
   const R=await Promise.all([d+'.es',d+'.com'].map(u=>lee(u).catch(()=>null)));return R[0]||R[1]}
 /* ============ motor: lo ejecuta quien crea la partida ============ */
-const CFG={temas:TEMAS,estilo:'libre',rondas:10,seg:30,modo:'vidas',vidas:3,racha:true,doble:true,propias:''};
+const CFG={temas:TEMAS.filter(t=>t!=LOCA),estilo:'libre',rondas:10,seg:30,modo:'vidas',vidas:3,racha:true,doble:true,propias:''};
 let G=null,V=null,yo=mem.get('id',sessionStorage)||uid(),pub=()=>{},fin=0;mem.set('id',yo,sessionStorage);
 /* las vidas solo cuentan si juegan dos o más */
 const modo=()=>G.modo||G.cfg.modo,vivo=p=>modo()!='vidas'||p.lives>0,juegan=()=>G.players.filter(vivo);
-function nueva(mode,code){G={modo:null,mode,code,cfg:{...CFG,...mem.get('cfg4')},players:[],phase:'lobby',round:0,q:null,ans:{},votes:{},res:[],doubt:[],used:[],turn:0,ready:false,left:0};G.cfg.temas=G.cfg.temas.filter(t=>TEMAS.includes(t));}
+function nueva(mode,code){G={modo:null,mode,code,cfg:{...CFG,...mem.get('cfg5')},players:[],phase:'lobby',round:0,q:null,ans:{},res:[],doubt:[],used:[],turn:0,ready:false,left:0};G.cfg.temas=G.cfg.temas.filter(t=>TEMAS.includes(t));}
 function mete(id,n){n=String(n||'').trim().slice(0,14)||'Jugador';let p=G.players.find(p=>p.id==id)||G.players.find(p=>!p.host&&sinT(p.n)==sinT(n)&&Date.now()-p.seen>15000);
   if(p){p.id=id;p.seen=Date.now();return p}
   if(G.players.length>=12)return null;let b=n,i=2;while(G.players.some(p=>sinT(p.n)==sinT(n)))n=b.slice(0,12)+' '+i++;
@@ -533,7 +608,7 @@ function pregunta(){const c=G.cfg,own=c.propias.split('\n').map(s=>s.trim()).fil
     const rec=G.used.slice(-6).map(u=>parseInt(u)),lis=[...new Set(P.map(q=>q.li))],f=lis.filter(l=>!rec.includes(l)),li=rnd(f.length?f:lis);q=rnd(P.filter(q=>q.li===li))}
   G.used.push(id(q));return q.own?{t:q.t,tema:'Pregunta propia',own:1}:{li:q.li,c:q.c,t:LISTAS[q.li].t,tema:LISTAS[q.li].tema}}
 const reloj=()=>{fin=G.cfg.seg?Date.now()+G.cfg.seg*1000:0};
-function ronda(mismo){if(!mismo)G.round++;G.q=pregunta();G.q.luna=G.cfg.doble&&G.round%5==0;G.ans={};G.votes={};G.res=[];G.doubt=[];G.phase='ask';G.turn=0;G.ready=G.mode=='local'&&juegan().length>1?false:true;if(G.ready)reloj();else fin=0;emite()}
+function ronda(mismo){if(!mismo)G.round++;G.q=pregunta();G.q.luna=G.cfg.doble&&G.round%5==0;G.ans={};G.res=[];G.doubt=[];G.phase='ask';G.turn=0;G.ready=G.mode=='local'&&juegan().length>1?false:true;if(G.ready)reloj();else fin=0;emite()}
 function empieza(){if(!G.cfg.temas.length&&!G.cfg.propias.trim())return toast('Elige al menos una temática');if(!G.players.length)return;
   G.modo=G.players.length>1?G.cfg.modo:'puntos';G.players.forEach(p=>{p.pts=0;p.lives=G.cfg.vidas;p.out=0;p.racha=0;p.x2=true});G.round=0;ronda()}
 function responde(pid,x,j,lit){if(G.phase!='ask')return;const p=G.players.find(p=>p.id==pid);if(!p||!vivo(p)||G.ans[pid])return;
@@ -548,33 +623,32 @@ function cierra(){const D=new Map;fin=0;
     const v=m||G.q.own?null:variante(G.q.li,a.x);
     if(!cumple(G.q.c,a.x)&&!(m&&cumple(G.q.c,m.w))){a.s='mal';if(m)a.w=m.w;continue}
     if(m){a.s='ok';a.w=m.w;a.k='='+m.k[0];continue}
-    if(v){a.s='var';a.w=v.w;continue}
-    a.s='duda';if(!D.has(a.k))D.set(a.k,{k:a.k,x:a.x,de:[]});D.get(a.k).de.push(p.id)}
-  G.doubt=[...D.values()];G.votes={};G.fix={};G.antes=null;if(!G.doubt.length)return cuenta();G.phase='vote';G.mira=!G.q.own&&!enClaude&&!!PISTA[G.q.li];G.tope=0;emite();if(G.mira)consulta();else abreVoto()}
-async function consulta(){const g=G,r=g.round,q=g.q;await Promise.all(g.doubt.map(async d=>{d.wiki=await juzga(q.li,d.x).catch(()=>({v:'red'}))}));if(G!==g||g.round!=r||g.q!==q||g.phase!='vote')return;
-  g.mira=false;for(const a of Object.values(g.ans))if(a.s=='duda'){const w=g.doubt.find(d=>d.k==a.k)?.wiki;if(w?.v=='si'||w?.v=='no'){a.s=w.v=='si'?'wiki':'fuera';a.por=(w.t?w.t+': ':'')+w.txt}}
-  g.doubt=g.doubt.filter(d=>d.wiki.v!='si'&&d.wiki.v!='no');if(!g.doubt.length)return cuenta();abreVoto()}
-function abreVoto(){G.mira=false;if(G.mode=='online')G.tope=Date.now()+20000;emite();if(G.mode=='online')quizaCuenta()}
-function vota(pid,k,v){if(G.phase!='vote'||G.mira)return;const d=G.doubt.find(d=>d.k==k);if(!d||(G.mode=='online'&&d.de.includes(pid)))return;(G.votes[k]??={})[pid]=!!v;emite();if(G.mode=='online')quizaCuenta()}
-function quizaCuenta(){if(G.mira)return;const falta=G.doubt.some(d=>G.players.some(p=>on(p)&&!d.de.includes(p.id)&&!(p.id in(G.votes[d.k]||{}))));if(!falta||(G.tope&&Date.now()>G.tope))cuenta()}
-/* las de la lista principal van de 10 a 80 por orden; las añadidas, de 55 a 90 */
+    if(G.q.own){a.s='libre';continue}
+    if(v)a.w=v.w;a.s='duda';if(!D.has(a.k))D.set(a.k,{k:a.k,x:a.x})}
+  G.doubt=[...D.values()];G.fix={};G.antes=null;if(!G.doubt.length)return cuenta();G.phase='check';emite();consulta()}
+async function consulta(){const g=G,r=g.round,q=g.q;const J=new Map(await Promise.all(g.doubt.map(async d=>[d.k,await juzga(q.li,d.x)])));if(G!==g||g.round!=r||g.q!==q||g.phase!='check')return;
+  for(const a of Object.values(g.ans))if(a.s=='duda'){const j=J.get(a.k),base=a.w,mm=j.v=='si'&&j.id&&busca(q.li,j.id,true);a.fu=j.t||'';a.por=j.txt||'';
+    /* si es otro nombre de algo de la lista, cuenta como eso */
+    if(mm){a.s='ok';a.w=mm.w;a.k='='+mm.k[0]}
+    else if(j.v=='si'&&!(base&&!j.mismo)){a.s='wiki';a.n=j.n??3;a.w='';if(j.id)a.k='w'+key(j.id)}
+    else if(base){const m=LISTAS[q.li].items.find(z=>z.w==base);a.s='ok';a.k='='+m.k[0];a.por='Cuenta como «'+base+'»';a.fu=''}
+    else a.s=j.v=='red'?'red':'fuera'}
+  cuenta()}
+/* posición en la lista, de más a menos típica, convertida en uno de los cinco niveles */
 const altura=(Q,x)=>{const T=Q.filter(z=>!z.ex==!x.ex),f=T.length>1?T.indexOf(x)/(T.length-1):.5;return Math.round(x.ex?55+35*f:10+(T.length<Q.length?70:80)*f)};
-const BIEN={ok:1,var:1,luna:1,wiki:1};
+const nivel=(Q,x)=>{const h=altura(Q,x);return h<25?0:h<42?1:h<58?2:h<76?3:4};
+const BIEN={ok:1,wiki:1,red:1,libre:1,jefe:1};
 function corrige(pid){const a=G.ans[pid];if(G.phase!='reveal'||!a||a.s=='nada')return;G.fix[pid]=!BIEN[a.f];cuenta()}
 function cuenta(){if(!G||G.phase=='lobby'||G.phase=='end')return;
-  const vale=k=>{const v=Object.values(G.votes[k]||{});const d=G.doubt.find(d=>d.k==k),t=G.mode=='local'?1:Math.max(1,G.players.filter(p=>on(p)&&!d?.de.includes(p.id)).length);const si=v.filter(Boolean).length;return d?.wiki?.v=='nada'?si>t/2||(si&&si==t/2):v.length-si<=t/2};
-  if(!G.antes)G.antes=G.players.map(p=>({id:p.id,pts:p.pts,lives:p.lives,out:p.out||0,out:p.out||0,racha:p.racha||0,x2:p.x2}));for(const o of G.antes){const p=G.players.find(p=>p.id==o.id);if(p)Object.assign(p,o)}
-  const P=G.q.own?[]:pool(G.q),n={},J=juegan();
-  for(const p of J){const a=G.ans[p.id];if(a.s=='duda')a.s=vale(a.k)?'luna':'no';const f=G.fix[p.id];a.f=f==null?a.s:f?(/mal|no$|fuera/.test(a.s)?(a.w?'ok':'luna'):a.s):(/mal|no|nada|fuera/.test(a.s)?a.s:'quit');if(BIEN[a.f])n[a.k]=(n[a.k]||0)+1}
-  G.res=J.map(p=>{const a=G.ans[p.id];let alt=0,d='';
-    const s=a.f,rango=()=>{const x=LISTAS[G.q.li].items.find(x=>x.w==a.w);return altura(P.includes(x)?P:LISTAS[G.q.li].items,x)};
-    if(s=='ok'||s=='var'){alt=rango();if(s=='var')alt=Math.max(alt,55);d=s=='var'?'Variante de «'+a.w+'»':alt<30?'De las primeras que se le ocurren a todos':alt<60?'Conocida':alt<80?'Poco común':'Rarísima'}
-    else if(s=='wiki'){alt=100;d='¡No estaba ni en la lista! Confirmada: '+a.por}
-    else if(s=='luna'){alt=100;d=G.q.own?'Válida':'¡No estaba ni en la lista!'}
-    else d={nada:'Sin respuesta',mal:'Le falta la condición: '+conTxt(G.q.c).toLowerCase(),no:'La mesa no la da por buena',fuera:'No tiene que ver. '+(a.por||''),quit:'Anulada por el anfitrión'}[s];
-    const c=n[a.k]||1;if(alt&&c>1)d+=` · la han dicho ${c}, se reparten los puntos`;
-    let pts=Math.round(alt/c);const base=pts;if(a.j){pts*=2;p.x2=false;d+=' · comodín ×2'}if(G.q.luna)pts*=2;
-    return{id:p.id,x:s=='ok'?a.w||a.x:a.x,s,alt:base,pts,d}}).sort((a,b)=>b.pts-a.pts);
+  if(!G.antes)G.antes=G.players.map(p=>({id:p.id,pts:p.pts,lives:p.lives,out:p.out||0,racha:p.racha||0,x2:p.x2}));for(const o of G.antes){const p=G.players.find(p=>p.id==o.id);if(p)Object.assign(p,o)}
+  const P=G.q.own?[]:pool(G.q),quien={},J=juegan();
+  for(const p of J){const a=G.ans[p.id],f=G.fix[p.id];a.f=f==null?a.s:f?(BIEN[a.s]?a.s:a.w?'ok':'jefe'):(BIEN[a.s]?'quit':a.s);if(BIEN[a.f])(quien[a.k]??=[]).push(p)}
+  G.res=J.map(p=>{const a=G.ans[p.id],s=a.f;let n=null;
+    if(s=='ok'){const L=LISTAS[G.q.li].items,x=L.find(x=>x.w==a.w);n=nivel(P.includes(x)?P:L,x)}else if(s=='wiki')n=a.n;else if(s=='red')n=1;else if(s=='libre'||s=='jefe')n=2;
+    const r={id:p.id,x:a.x,w:s=='ok'&&key(a.w)!=key(a.x)?a.w:'',s,n,base:n==null?0:NIV[n][0],
+      d:{ok:a.por||'',wiki:(a.fu?a.fu+'. ':'')+a.por,red:'Sin conexión para comprobarla',libre:'Pregunta vuestra, sin comprobar',jefe:'La acepta el anfitrión',nada:'No ha contestado',mal:'No cumple: '+conTxt(G.q.c).toLowerCase(),fuera:(a.fu?a.fu+'. ':'')+a.por,quit:'Anulada por el anfitrión'}[s]};
+    const otros=n==null?[]:quien[a.k].filter(q=>q!==p).map(q=>q.n);r.igual=otros;r.alt=otros.length?r.base/2:r.base;r.pts=r.alt;
+    if(a.j){p.x2=false;if(r.pts)r.x2=1;r.pts*=2}if(G.q.luna){if(r.pts)r.luna=1;r.pts*=2}return r}).sort((a,b)=>b.pts-a.pts);
   G.res.forEach(r=>G.players.find(p=>p.id==r.id).pts+=r.pts);
   if(modo()=='vidas'){const mn=Math.min(...G.res.map(r=>r.pts)),mx=Math.max(...G.res.map(r=>r.pts));G.res.forEach(r=>{if(r.pts==mn&&mn<mx){const p=G.players.find(p=>p.id==r.id);p.lives--;r.pierde=true}});
     /* racha: 3 respuestas seguidas de 70 puntos o más (sin contar el ×2) dan una vida, hasta 2 por encima de las iniciales */
@@ -586,7 +660,7 @@ function sigue(){if(G.phase!='reveal')return;if(acaba()){G.phase='end';emite()}e
 function vista(){const g=G,o={mode:g.mode,code:g.code,phase:g.phase,round:g.round,q:g.q&&{t:g.q.t,tema:g.q.tema,c:conTxt(g.q.c),k:g.q.c,li:g.q.own?-1:g.q.li,luna:g.q.luna},turn:g.turn,ready:g.ready,
    cfg:{...g.cfg,modo:g.phase=='lobby'?g.cfg.modo:modo(),propias:g.cfg.propias?1:''},left:fin?Math.max(0,fin-Date.now()):0,ult:g.phase=='reveal'&&acaba(),pistas:g.phase=='reveal'?g.pistas:null,
    players:g.players.map(p=>({id:p.id,n:p.n,c:p.c,pts:p.pts,lives:p.lives,out:p.out||0,racha:p.racha||0,x2:p.x2,host:p.host,on:on(p),ya:!!g.ans[p.id]}))};
-  if(g.phase=='vote'){o.doubt=g.doubt;o.mira=g.mira;o.votes=g.votes}if(g.phase=='reveal')o.res=g.res;return o}
+  if(g.phase=='check')o.doubt=g.doubt.map(d=>d.x);if(g.phase=='reveal')o.res=g.res;return o}
 function emite(){mem.set('game',{G,at:Date.now(),yo});const v=vista();pub(v);recibe(v)}
 
 /* ============ red: mensajes por MQTT, sin servidor propio ============ */
@@ -602,7 +676,7 @@ function escuchaHost(c,code){red=c;esHost=true;c.subscribe(canal(code)+'p');pub=
   c.on('message',(t,b)=>{if(!G||G.mode!='online')return;let m;try{m=JSON.parse(b)}catch{return}if(!m||typeof m.id!='string'||m.id.length>20||m.id===yo)return;
     let p=G.players.find(p=>p.id===m.id);
     if(m.t=='join'){const nuevo=!p;if(G.fuera?.includes(m.id))return;p=mete(m.id,m.n);if(!p)return;if(nuevo&&G.phase!='lobby'&&modo()=='vidas')p.lives=Math.max(1,Math.min(...G.players.filter(q=>q!==p&&q.lives>0).map(q=>q.lives),G.cfg.vidas));return emite()}
-    if(!p)return;const antes=on(p);p.seen=Date.now();if(m.t=='ans')responde(m.id,m.x,m.j,m.lit);else if(m.t=='vote')vota(m.id,m.k,m.v);else if(m.t=='bye'){p.seen=0;emite()}else if(!antes)emite()});}
+    if(!p)return;const antes=on(p);p.seen=Date.now();if(m.t=='ans')responde(m.id,m.x,m.j,m.lit);else if(m.t=='bye'){p.seen=0;emite()}else if(!antes)emite()});}
 async function creaSala(nombre){for(const[l,url]of SRV){try{const c=await conecta(url),code=l+Array.from({length:4},()=>rnd([...'BCDFGHJKLMNPQRSTVWXZ23456789'])).join('');nueva('online',code);const p=mete(yo,nombre);p.host=true;escuchaHost(c,code);location.hash=code;return emite()}catch{}}
   throw Error()}
 async function entra(code,nombre){const s=SRV.find(s=>s[0]==code[0]);if(!s||code.length!=5)throw Error('código');const c=await conecta(s[1]);red=c;esHost=false;V=null;ultimo=0;
@@ -614,7 +688,7 @@ async function entra(code,nombre){const s=SRV.find(s=>s[0]==code[0]);if(!s||code
 const manda=o=>{if(!red||esHost||G){return}red.di(o)};
 let tic=0;setInterval(()=>{tic++;
   if(G){if(G.phase=='ask'&&fin&&Date.now()>fin+(G.mode=='online'?1500:300)){if(G.mode=='local'){const p=juegan()[G.turn];responde(p.id,$('#resp')?.value,joker)}else cierra()}
-    if(G.mode=='online'&&tic%4==0){pub(vista());if(V&&V.players.some((p,i)=>G.players[i]&&p.on!=on(G.players[i])))emite();if(G.phase=='vote')quizaCuenta()}}
+    if(G.mode=='online'&&tic%4==0){pub(vista());if(V&&V.players.some((p,i)=>G.players[i]&&p.on!=on(G.players[i])))emite()}}
   else if(red&&V&&tic%5==0){manda({t:'ping'});if(!V.players.some(p=>p.id==yo)&&!V.fuera)manda({t:'join',n:mem.get('nombre')});if(ultimo&&Date.now()-ultimo>15000)toast('Esperando al anfitrión… comprueba que tiene la página abierta')}},1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(red&&!red.connected)red.reconnect?.();if(G&&G.mode=='online')emite();despierta()}});
 const despierta=()=>{navigator.wakeLock?.request('screen').catch(()=>{})};
@@ -633,7 +707,7 @@ const yoP=()=>V?.players.find(p=>p.id==yo);
 const soyJefe=()=>!!G;
 function recibe(v){V=v;localFin=v.left?Date.now()+v.left:0;pinta()}
 function pinta(){if(!V)return inicio();const v=V,k=[v.phase,v.round,v.q?.t,v.q?.c,v.mode=='local'?v.turn+'.'+v.ready:!!v.players.find(p=>p.id==yo)?.ya,v.phase=='lobby'&&v.mode].join('|');
-  if(k!=clave){clave=k;joker=false;avisada='';literal='';({lobby:pLobby,ask:pAsk,vote:pVote,reveal:pReveal,end:pEnd}[v.phase]||inicio)();scrollTo(0,0)}else parche()}
+  if(k!=clave){clave=k;joker=false;avisada='';literal='';({lobby:pLobby,ask:pAsk,check:pCheck,reveal:pReveal,end:pEnd}[v.phase]||inicio)();scrollTo(0,0)}else parche()}
 const vidas=(n,caen=0)=>{const T=Math.max(+V.cfg.vidas||3,n+caen);return`<span class="vd" role="img" aria-label="${n==1?'1 vida':(+n)+' vidas'}">${Array.from({length:Math.min(T,9)},(_,i)=>`<svg viewBox="0 0 24 22" class="${i<n?'':i<n+caen?'cae':'no'}"><path d="M12 21C5 15 1 11 1 6.500 1 3 3.700 1 6.500 1 9 1 11 2.500 12 4.500 13 2.500 15 1 17.500 1 20.300 1 23 3 23 6.500 23 11 19 15 12 21z"/></svg>`).join('')}</span>`};
 const nombre=p=>e(p.n)+(V.mode=='online'&&p.id==yo?' (tú)':'')+(p.on?'':' · desconectado');
 const orden=P=>[...P].sort((a,b)=>(V.cfg.modo=='vidas'?b.lives-a.lives||b.out-a.out:0)||b.pts-a.pts);
@@ -647,10 +721,10 @@ function inicio(err=''){clave='inicio';const n=mem.get('nombre')||'',h=location.
   ${enClaude?`<div class="panel"><p><b>Cada uno con su móvil</b></p><p class="small soft">Las salas online no funcionan dentro de Claude, porque aquí la conexión entre jugadores está bloqueada. Funcionan al subir el archivo del juego a tu propia web.</p></div>`:`
   <h3 style="margin-bottom:0">Cada uno con su móvil</h3><label class="stack" style="gap:6px">Tu nombre<input type="text" id="nom" maxlength="14" autocomplete="off" value="${e(n)}"></label>
   <button class="wide moon" data-a="crear">Crear una sala</button>
-  <div class="row" style="flex-wrap:nowrap"><input type="text" id="cod" maxlength="5" placeholder="Código de sala" aria-label="Código de sala" autocomplete="off" autocapitalize="characters" value="${/^[A-Z0-9]{5}$/.test(h)?h:''}"><button class="moon" data-a="entrar" style="min-height:52px">Entrar</button></div>`}
+  <div class="row" style="flex-wrap:nowrap"><input type="text" id="cod" maxlength="5" placeholder="Código de sala" aria-label="Código de sala" autocomplete="off" autocapitalize="characters" value="${/^[A-Z0-9]{5}$/.test(h)?h:''}"><button class="moon" data-a="entrar" style="min-height:52px;flex:none">Entrar</button></div>`}
   <p id="err" role="alert" style="color:#ffc2b3;font-weight:600">${e(err)}</p></div>
-  <details><summary>Cómo se puntúa</summary><div class="soft"><p>Cada respuesta válida vale de 10 a 90 puntos según lo rara que sea en mi lista. El orden es una estimación, no una encuesta.</p><p>Si dices algo que no está en la lista, el juego lo comprueba al momento en Wikipedia y, si es una marca, en su web. Si lo confirma, llegas a la luna: 100 puntos. Si no tiene nada que ver, 0. Solo se vota lo que no queda claro.</p><p>El anfitrión puede corregir cualquier respuesta al ver los resultados.</p><p>Si dos o más decís lo mismo, os repartís los puntos. Cada jugador tiene un comodín ×2 por partida.</p><p>Si jugáis con vidas, quien menos puntos saca en la ronda pierde una. Si hay empate en el último puesto, la pierden todos los empatados. Si empatáis todos, nadie. Con 3 respuestas seguidas de 70 puntos o más ganas una vida.</p></div></details>
-  ${enClaude?'':`<details><summary>Comprobar una respuesta</summary><form id="fc" class="stack"><select id="cl" aria-label="Pregunta" style="background:var(--moon);color:var(--ink);border:0;border-radius:14px;padding:12px;min-height:52px;width:100%">${LISTAS.map((l,i)=>PISTA[i]?`<option value="${i}">${e(l.t)}</option>`:'').join('')}</select><input type="text" id="cx" maxlength="60" placeholder="Respuesta" aria-label="Respuesta a comprobar" autocomplete="off"><button class="moon">Comprobar</button><p id="cv" role="status" style="margin:0"></p></form></details>`}
+  <details><summary>Cómo se puntúa</summary><p class="soft">Cada respuesta válida entra en uno de estos cinco niveles:</p>${tablaPts()}<div class="soft"><p><b>No vale: 0.</b> Si no tiene que ver con la pregunta, no existe o la dejas en blanco.</p><p><b>Mitad</b> si otro jugador dice lo mismo.</p><p><b>Doble</b> con el comodín (uno por partida) y en la luna llena (cada 5 rondas).</p><p>El nivel sale de listas ordenadas de más a menos típico. Lo que no está en la lista se comprueba en Wikipedia, el Wikcionario, un diccionario de asturiano o la web de la marca, y su nivel depende de cuánta gente lo consulta.</p><p>Con vidas, quien menos puntos saca en la ronda pierde una. Si hay empate en el último puesto, la pierden todos los empatados. Si empatáis todos, nadie. Con 3 respuestas seguidas de 70 puntos o más ganas una vida.</p></div></details>
+  ${enClaude?'':`<details><summary>Comprobar una respuesta</summary><form id="fc" class="stack"><select id="cl" aria-label="Pregunta" style="background:var(--moon);color:var(--ink);border:0;border-radius:14px;padding:12px;min-height:52px;width:100%">${LISTAS.map((l,i)=>!es(i,'z')?`<option value="${i}">${e(l.t)}</option>`:'').join('')}</select><input type="text" id="cx" maxlength="60" placeholder="Respuesta" aria-label="Respuesta a comprobar" autocomplete="off"><button class="moon">Comprobar</button><p id="cv" role="status" style="margin:0"></p></form></details>`}
   <p class="small soft mt">${TEMAS.length} temáticas, ${LISTAS.length} preguntas base y ${(LISTAS.length+RETOS.length).toLocaleString('es')} combinaciones con letra o condición.</p>`}
 
 const seg=(id,ops,v)=>`<div class="chips">${ops.map(([k,t])=>`<button data-a="op" data-k="${id}" data-v="${k}" aria-pressed="${String(v)==String(k)}">${t}</button>`).join('')}</div>`;
@@ -661,7 +735,7 @@ function ajustes(){const c=G.cfg;return`<div id="aj"><h3>Temáticas</h3><div cla
   <div id="rds" ${c.modo=='vidas'?'hidden':''}><h3>Rondas</h3>${seg('rondas',[5,10,15,20,30].map(n=>[n,n]),c.rondas)}</div>
   <h3>Tiempo para contestar</h3>${seg('seg',[[15,'15 s'],[30,'30 s'],[45,'45 s'],[60,'1 min'],[0,'Sin límite']],c.seg)}
   <h3>Luna llena: cada 5 rondas, puntos dobles</h3>${seg('doble',[[true,'Sí'],[false,'No']],c.doble)}
-  <details><summary>Añadir preguntas vuestras</summary><textarea id="pro" rows="4" placeholder="Una por línea. Por ejemplo: Una manía del abuelo">${e(c.propias)}</textarea><p class="small soft">En estas, la mesa vota todas las respuestas.</p></details></div>`}
+  <details><summary>Añadir preguntas vuestras</summary><textarea id="pro" rows="4" placeholder="Una por línea. Por ejemplo: Una manía del abuelo">${e(c.propias)}</textarea><p class="small soft">En estas no se puede comprobar nada: cada respuesta vale 50, o la mitad si coincidís. El anfitrión puede anular las que no valgan.</p></details></div>`}
 const modoTxt=()=>G.cfg.modo=='vidas'?'Quien menos puntos saca en cada ronda pierde una vida. Sin vidas, quedas fuera. Gana el último en pie. Hacen falta dos jugadores; en solitario se juega a puntos.':'Gana quien más puntos sume al final.';
 function pLobby(){
   if(V.mode=='local'){app.innerHTML=`<div class="row sp"><h2>Preparad la partida</h2><button class="link small" data-a="salir">Volver</button></div><h3>Jugadores</h3><div id="lis"></div>
@@ -675,32 +749,31 @@ function parche(){const v=V;
   if(v.phase=='lobby'&&$('#lis')){$('#lis').innerHTML=v.players.map(p=>`<div class="pl ${p.on?'':'off'}">${cohete(p.c,0)}<b>${nombre(p)}</b>${soyJefe()&&!p.host?`<button class="link small" data-a="fuera" data-v="${e(p.id)}">Quitar</button>`:p.host?'<span class="small soft">Anfitrión</span>':''}</div>`).join('')||'<p class="soft">Añade a quien juegue. También puedes jugar en solitario.</p>';
     if($('#info'))$('#info').innerHTML=`<p><b>${v.cfg.modo=='vidas'?(+v.cfg.vidas)+(v.cfg.vidas==1?' vida':' vidas')+' por jugador':(+v.cfg.rondas)+' rondas'}</b>, ${+v.cfg.seg?(+v.cfg.seg)+' segundos por pregunta':'sin límite de tiempo'}</p><p class="small soft">${v.cfg.temas.map(e).join(', ')}</p>`}
   if($('#faltan')&&v.phase=='ask'){const f=v.players.filter(p=>!p.ya&&p.on&&(v.cfg.modo!='vidas'||p.lives>0));$('#faltan').textContent=f.length?'Faltan: '+f.map(p=>p.n).join(', '):'Ya estamos todos'}
-  if(v.phase=='vote')dudas()}
+}
 const tarjeta=()=>`<div class="q"><p class="soft">${e(V.q.tema)}${V.q.luna?' · <b style="color:var(--moon)">Luna llena, puntos dobles</b>':''}</p><h2>${e(V.q.t)}</h2>${V.q.c?`<p class="small" style="margin:14px 0 0">Condición extra, obligatoria:</p><div class="con" style="margin-top:4px">${e(V.q.c)}</div>`:''}</div>`;
-function pAsk(){const L=V.mode=='local',vivos=V.players.filter(p=>V.cfg.modo!='vidas'||p.lives>0),p=L?vivos[V.turn]:yoP();
+function pAsk(){if(V.q.li>=0&&es(V.q.li,'a'))cargaAstu();const L=V.mode=='local',vivos=V.players.filter(p=>V.cfg.modo!='vidas'||p.lives>0),p=L?vivos[V.turn]:yoP();
   if(L&&!V.ready){app.innerHTML=cab()+`<div style="margin:auto 0;text-align:center"><div style="width:90px;margin:auto">${cohete(p.c).replace('<svg','<svg style="width:90px"')}</div><p class="soft">Pasa el móvil a</p><h2>${e(p.n)}</h2>${V.cfg.modo=='vidas'?`<p>${vidas(p.lives)}</p>`:''}<p>Que nadie más mire la pantalla.</p></div><button class="wide hot" data-a="listo">Soy ${e(p.n)}, ver la pregunta</button>`;return}
   const juega=p&&vivos.includes(p);
-  if(!juega||(!L&&p.ya)){app.innerHTML=cab()+`<div class="bar"><i id="t"></i></div>`+tarjeta()+(juega?`<div class="panel"><p class="soft">Tu respuesta</p><p class="big" style="font-size:26px;overflow-wrap:anywhere">${e(enviado||'(vacía)')}</p></div>`:'<p>Te has quedado sin vidas. Puedes seguir mirando y votar las respuestas dudosas.</p>')+`<p id="faltan" class="soft"></p>`+(soyJefe()?'<div class="mt"><button class="wide" data-a="cerrar">No esperar más</button></div>':'');return parche()}
+  if(!juega||(!L&&p.ya)){app.innerHTML=cab()+`<div class="bar"><i id="t"></i></div>`+tarjeta()+(juega?`<div class="panel"><p class="soft">Tu respuesta</p><p class="big" style="font-size:26px;overflow-wrap:anywhere">${e(enviado||'(vacía)')}</p></div>`:'<p>Te has quedado sin vidas. Puedes seguir mirando.</p>')+`<p id="faltan" class="soft"></p>`+(soyJefe()?'<div class="mt"><button class="wide" data-a="cerrar">No esperar más</button></div>':'');return parche()}
   app.innerHTML=cab()+`<div class="bar"><i id="t"></i></div>`+(V.cfg.modo=='vidas'?`<p style="margin:-10px 0 6px">${vidas(p.lives)}${p.racha?` <span class="small soft">Racha ${+p.racha} de 3</span>`:''}</p>`:'')+tarjeta()+`<form id="fr" class="stack"><input type="text" id="resp" maxlength="60" placeholder="${L?e(p.n)+', tu respuesta':'Tu respuesta'}" aria-label="Tu respuesta" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><div id="sug" role="alert" class="sug"></div><p id="ojo" role="alert" style="margin:0;color:#ffd0c4;font-weight:600"></p><button class="wide hot">Lanzar</button>${p.x2?'<button type="button" class="wide" style="font-size:17px" data-a="x2" aria-pressed="false">Usar mi comodín ×2</button>':''}</form>${soyJefe()&&(!L||V.turn==0)?'<div class="mt"><button class="link small" data-a="otra">Cambiar de pregunta</button></div>':''}<p id="faltan" class="small soft" ${L?'hidden':''}></p>`;
   $('#resp').focus({preventScroll:true});parche()}
-function pVote(){app.innerHTML=cab()+tarjeta()+`<h3 style="margin-top:0">No está claro. ¿Valen?</h3><div id="dud"></div><p class="soft small">${V.mode=='local'?'Decidid entre todos y pulsad para seguir. Si vale, son 100 puntos.':'Las que no aparecen en ningún sitio necesitan el visto bueno de la mitad de los demás. El resto vale salvo que más de la mitad diga que no.'}</p>${soyJefe()?`<div class="mt"><button class="wide hot" data-a="contar">${V.mode=='local'?'Lanzar los cohetes':'No esperar más votos'}</button></div>`:''}`;dudas()}
-function dudas(){if(!$('#dud'))return;const yov=V.mode=='local'?'mesa':yo;if(V.mira){$('#dud').innerHTML='<p>Comprobando: '+V.doubt.map(d=>'<b>'+e(d.x)+'</b>').join(', ')+'…</p>';return}$('#dud').innerHTML=V.doubt.map((d,i)=>{const m=V.mode=='online'&&d.de.includes(yo),v=V.votes[d.k]?.[yov],n=Object.keys(V.votes[d.k]||{}).length,val=v??(V.mode=='local'?d.wiki?.v!='nada':null);
-  return`<div class="dbt"><div><b>${e(d.x)}</b><div class="small soft">${V.mode=='local'?d.de.map(id=>e(V.players.find(p=>p.id==id)?.n)).join(', '):n+(n==1?' voto':' votos')}</div>${d.wiki&&(d.wiki.t||d.wiki.v!='duda')?`<div class="small soft">${d.wiki.t?e(d.wiki.t)+': '+e(d.wiki.txt)+'…':d.wiki.v=='red'?'No se ha podido comprobar.':d.wiki.v=='nada'?'No aparece en ningún sitio.':''}</div>`:''}</div>${m?'<span class="small soft" style="grid-column:span 2">Es la tuya</span>':`<button data-a="voto" data-i="${i}" data-v="1" aria-pressed="${val===true}">Vale</button><button data-a="voto" data-i="${i}" data-v="0" aria-pressed="${val===false}">No vale</button>`}</div>`}).join('')}
+function pCheck(){app.innerHTML=cab()+tarjeta()+`<div class="panel"><p><b>Comprobando en los diccionarios y en Wikipedia</b></p><p class="soft" style="margin-bottom:0;overflow-wrap:anywhere">${V.doubt.map(e).join(', ')}</p></div>`}
+const tablaPts=()=>`<div class="niv">${NIV.map(([p,t],i)=>`<div><span class="ch n${i}">${t}</span><b>${p}</b></div>`).join('')}</div>`;
 function pReveal(){const R=V.res,filas=V.players.filter(p=>R.some(r=>r.id==p.id)),n=filas.length,nm=r=>e(V.players.find(p=>p.id==r.id)?.n),caen=R.filter(r=>r.pierde),ganan=R.filter(r=>r.gana),fuera=caen.filter(r=>r.quedan<1),tocados=caen.filter(r=>r.quedan>0),lista=a=>a.map(nm).join(', ').replace(/, ([^,]*)$/,' y $1');
   app.innerHTML=cab()+`<p style="margin-bottom:0"><b>${e(V.q.t)}</b>${V.q.c?' · '+e(V.q.c):''}${V.q.luna?' · Luna llena, puntos dobles':''}</p><div class="space"><svg class="sc" viewBox="0 0 400 300" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${estrellas(400,240,40)}${lunaSvg(200,-28,86)}</svg><svg class="sc" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 268q200-34 400 0v40H0z" fill="#a6d65b"/><path d="M0 282q200-30 400 0v30H0z" fill="#5f9c3e"/></svg>${filas.map((p,i)=>`<div class="rk" data-h="${Math.max(0,Math.min(100,+R.find(r=>r.id==p.id).alt||0))}" style="left:${(i+.5)*100/n}%">${cohete(p.c)}<span>${e(p.n)}</span></div>`).join('')}</div>
   ${ganan.length?`<div class="golpe" style="background:var(--moon);color:var(--ink)" role="status"><p>${lista(ganan)} ${ganan.length>1?'ganan':'gana'} una vida: 3 respuestas muy buenas seguidas</p></div>`:''}
   ${caen.length?`<div class="golpe" role="status">${tocados.length?`<p>${lista(tocados)} ${tocados.length>1?'pierden':'pierde'} una vida</p>`:''}${fuera.length?`<p>${lista(fuera)} ${fuera.length>1?'quedan eliminados':'queda fuera de la partida'}</p>`:''}</div>`:V.cfg.modo=='vidas'?'<p class="soft">Empate total: nadie pierde vida.</p>':''}
-  <div>${R.map(r=>{const p=V.players.find(p=>p.id==r.id)||{n:'?'};return`<div class="res"><b>${e(p.n)}: ${e(r.x||'—')}</b><span class="pts">+${+r.pts}</span><span class="small soft">${e(r.d)}${r.racha&&!r.gana?` · racha ${r.racha>2?'completa, ya tiene el máximo de vidas':(+r.racha)+' de 3'}`:''}${soyJefe()&&r.s!='nada'?` <button class="link small" style="min-height:36px;padding:4px" data-a="corrige" data-v="${e(r.id)}">${BIEN[r.s]?'Anular':'Dar por buena'}</button>`:''}</span></div>`}).join('')}</div>
+  <div>${R.map(r=>{const p=V.players.find(p=>p.id==r.id)||{n:'?'};return`<div class="res"><b>${e(p.n)}: ${e(r.x||'—')}${r.w?' → '+e(r.w):''}</b><span class="pts">+${+r.pts}</span><div class="cu">${r.n==null?'<span class="ch cero">No vale: 0</span>':`<span class="ch n${+r.n}">${NIV[+r.n]?.[1]}: ${+r.base}</span>`}${r.igual?.length?`<span class="ch op">Mitad, igual que ${r.igual.map(e).join(' y ')}</span>`:''}${r.x2?'<span class="ch op">Comodín ×2</span>':''}${r.luna?'<span class="ch op">Luna llena ×2</span>':''}</div><span class="small soft">${e(r.d)}${r.racha&&!r.gana?` ${r.d?'· ':''}Racha ${r.racha>2?'completa, ya tiene el máximo de vidas':(+r.racha)+' de 3'}`:''}${soyJefe()&&r.s!='nada'?` <button class="link small" style="min-height:36px;padding:4px" data-a="corrige" data-v="${e(r.id)}">${BIEN[r.s]?'Anular':'Dar por buena'}</button>`:''}</span></div>`}).join('')}</div>
   ${V.pistas?`<div class="panel small"><p><b>Las típicas:</b> ${V.pistas.com.map(e).join(', ')}</p><p style="margin-bottom:0"><b>Raras que valían:</b> ${V.pistas.rar.map(e).join(', ')}</p></div>`:''}
   <h3>Clasificación</h3>${tabla()}${soyJefe()?`<div class="mt"><button class="wide hot" data-a="sigue">${V.ult?'Ver el final':'Siguiente ronda'}</button></div>`:'<p class="soft mt">El anfitrión pasa a la siguiente.</p>'}`;
   const H=$('.space').clientHeight;setTimeout(()=>document.querySelectorAll('.rk').forEach(x=>x.style.transform=`translateY(${-x.dataset.h/100*(H-150)}px)`),80);
-  const m=Math.max(...R.map(r=>r.alt));[330,440,550,m>=80?740:480].forEach((f,i)=>beep(f,.2,i*.16))}
+  const m=Math.max(...R.map(r=>+r.alt||0));[330,440,550,m>=80?740:480].forEach((f,i)=>beep(f,.2,i*.16))}
 function pEnd(){const P=orden(V.players),g=P.filter(p=>p.pts==P[0].pts&&(V.cfg.modo!='vidas'||(p.lives==P[0].lives&&p.out==P[0].out)));
   app.innerHTML=`<div class="hero" style="height:min(44vh,340px)">${hero()}<h1 style="font-size:clamp(30px,8.5vw,54px);max-width:none;right:18px;overflow-wrap:anywhere">${P.length==1?`${+P[0].pts} puntos`:g.length>1?'Empate: '+g.map(p=>e(p.n)).join(' y '):e(P[0].n)+' llega a la luna'}</h1></div>${tabla(P)}<div class="mt stack">${soyJefe()?'<button class="wide hot" data-a="revancha">Revancha</button><button class="wide" data-a="alobby">Cambiar ajustes</button>':'<p class="soft">El anfitrión puede lanzar la revancha.</p>'}<button class="link" data-a="salir">Salir</button></div>`;
   [440,550,660,880].forEach((f,i)=>beep(f,.3,i*.15))}
 
 /* ============ acciones ============ */
-const guarda=()=>mem.set('cfg4',G.cfg);let espera;
+const guarda=()=>mem.set('cfg5',G.cfg);let espera;
 const difunde=()=>{guarda();clearTimeout(espera);espera=setTimeout(()=>G&&emite(),150)};
 const temasUI=()=>{document.querySelectorAll('#tem button').forEach(b=>b.ariaPressed=G.cfg.temas.includes(TEMAS[b.dataset.v]));difunde()};
 function salir(){if(G?.mode=='online')mem.del('game');manda({t:'bye'});mem.del('sala',sessionStorage);const r=red;red=null;setTimeout(()=>r?.end(),200);pub=()=>{};G=V=null;esHost=false;fin=0;try{history.replaceState(null,'',location.pathname+location.search)}catch{location.hash=''}inicio()}
@@ -720,8 +793,7 @@ const A={
  async compartir(){const u=location.href.split('#')[0]+'#'+V.code;try{if(navigator.share)return await navigator.share({title:'Una en la luna',text:'Entra en mi sala: '+V.code,url:u})}catch(x){if(x.name=='AbortError')return}try{await navigator.clipboard.writeText(u);toast('Enlace copiado')}catch{toast('Diles el código: '+V.code)}},
  quiso(b){const v=b.dataset.v;quitaSug();$('#ojo').textContent='';$('#resp').value=v;literal=v;lanza()},
  listo(){G.ready=true;reloj();emite()},x2(b){joker=!joker;b.ariaPressed=joker;b.className=joker?'wide moon':'wide';b.textContent=joker?'Comodín ×2 puesto':'Usar mi comodín ×2'},
- corrige(b){corrige(b.dataset.v)},otra(){ronda(true)},cerrar(){cierra()},contar(){if(G.mode=='local')G.doubt.forEach(d=>{(G.votes[d.k]??={}).mesa??=d.wiki?.v!='nada'});cuenta()},sigue(){sigue()},revancha(){empieza()},alobby(){G.phase='lobby';G.modo=null;G.round=0;G.ans={};emite()},
- voto(b){const d=V.doubt[b.dataset.i],v=b.dataset.v=='1',id=V.mode=='local'?'mesa':yo;if(G)vota(id,d.k,v);else{manda({t:'vote',k:d.k,v});V={...V,votes:{...V.votes,[d.k]:{...V.votes[d.k],[yo]:v}}};dudas()}},
+ corrige(b){corrige(b.dataset.v)},otra(){ronda(true)},cerrar(){cierra()},sigue(){sigue()},revancha(){empieza()},alobby(){G.phase='lobby';G.modo=null;G.round=0;G.ans={};emite()},
  sonido(b){snd=!snd;mem.set('snd',snd);b.textContent=snd?'Quitar sonido':'Poner sonido'},
  salir(b){if(V&&V.phase!='lobby'&&V.phase!='end'&&!b.dataset.ok){b.dataset.ok=1;b.textContent='¿Seguro? Salir';return}salir()}};
 function reinicia(){clave='';if(G.phase=='ask'&&G.ready)reloj();emite();despierta()}
@@ -729,7 +801,7 @@ const grupo=()=>{if(G?.mode=='local')mem.set('grupo',G.players.map(p=>p.n))};
 document.addEventListener('click',x=>{const b=x.target.closest('[data-a]');if(b)A[b.dataset.a]?.(b)});
 document.addEventListener('submit',x=>{x.preventDefault();
   if(x.target.id=='fj'){const i=$('#nj');if(i.value.trim()){if(!mete(uid(),i.value))toast('Máximo 12 jugadores');i.value='';grupo();emite();i.focus()}}
-  if(x.target.id=='fc'){const li=+$('#cl').value,t=$('#cx').value.trim();if(!t)return;const m=busca(li,t)||variante(li,t),o=$('#cv');if(m){o.textContent='Vale: está en la lista ('+m.w+').';return}o.textContent='Comprobando…';juzga(li,t).then(j=>o.textContent=({si:'Vale. ',no:'No vale. ',duda:'Dudosa, se votaría. ',nada:'No aparece en ningún sitio, se votaría.',red:'Sin conexión para comprobarlo.'})[j.v]+(j.t?j.t+': ':'')+(j.txt||''))}
+  if(x.target.id=='fc'){const li=+$('#cl').value,t=$('#cx').value.trim();if(!t)return;const m=busca(li,t)||variante(li,t),o=$('#cv');const pon=(n,d)=>o.innerHTML=n==null?`<span class="ch cero">No vale: 0</span> ${e(d)}`:`<span class="ch n${n}">${NIV[n][1]}: ${NIV[n][0]}</span> ${e(d)}`;if(m&&busca(li,t)){pon(nivel(LISTAS[li].items,m),key(m.w)!=key(t)?m.w:'');return}o.textContent='Comprobando…';juzga(li,t).then(j=>{const mm=j.v=='si'&&j.id&&busca(li,j.id,true)||(m&&!(j.v=='si'&&j.mismo)?m:null);if(mm)pon(nivel(LISTAS[li].items,mm),'Cuenta como «'+mm.w+'»');else if(j.v=='red')o.textContent='Sin conexión para comprobarla.';else pon(j.v=='si'?j.n:null,(j.t?j.t+'. ':'')+(j.txt||''))})}
   if(x.target.id=='fr')lanza()});
 function sugiere(P,x){beep(330);const s=$('#sug');s.innerHTML=`<p style="margin:0 0 8px"><b>${P.length>1?'¿Querías decir una de estas?':`¿Querías decir «${e(P[0])}»?`}</b></p><div class="row">${P.map(p=>`<button type="button" class="hot" data-a="quiso" data-v="${e(p)}">${P.length>1?e(p):'Sí, '+e(p)}</button>`).join('')}<button type="button" class="moon" data-a="quiso" data-lit="1" data-v="${e(x)}">No, es «${e(x)}»</button></div>`;$('#fr .wide').hidden=true}
 const quitaSug=()=>{if($('#sug')?.childNodes.length){$('#sug').innerHTML='';$('#fr .wide').hidden=false}};
@@ -740,7 +812,7 @@ function lanza(auto){const i=$('#resp');if(!i)return;const x=i.value.trim();if(!
   if(G)responde(G.mode=='local'?juegan()[G.turn].id:yo,x,joker,literal==x);else{manda({t:'ans',x,j:joker,lit:literal==x});V={...V,players:V.players.map(p=>p.id==yo?{...p,ya:true}:p)};pinta()}}
 document.addEventListener('input',x=>{if(x.target.id=='resp')quitaSug();if(x.target.id=='pro'){G.cfg.propias=x.target.value.slice(0,4000);difunde()}if(x.target.id=='cod')x.target.value=x.target.value.toUpperCase()});
 let pitido=0;setInterval(()=>{const t=$('#t');if(!t||!V)return;if(!localFin){t.style.width='100%';return}const q=localFin-Date.now();t.style.width=Math.max(0,q/(V.cfg.seg*10))+'%';const s=Math.ceil(q/1000);if(s<=5&&s>0&&s!=pitido&&$('#resp')){pitido=s;beep(300)}if(q<=0&&V.mode=='online'&&$('#resp'))lanza(true)},200);
-window.__luna={parecidas,PISTA,juzga,variante,LISTAS,RETOS,busca,cumple,key,pool,get G(){return G}};
+window.__luna={juzga,es,nivel,comparte,parecidas,PISTA,juzga,variante,LISTAS,RETOS,busca,cumple,key,pool,get G(){return G}};
 inicio();
 const s=mem.get('sala',sessionStorage);if(s&&!enClaude&&location.hash.slice(1)==s.code)intenta(null,()=>entra(s.code,s.nombre),errSala);
 }
